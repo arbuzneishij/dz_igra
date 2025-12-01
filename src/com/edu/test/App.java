@@ -16,7 +16,6 @@ public class App {
         int location = 0;
         int lavka = 0;
         Random random = new Random();
-        boolean enemyDied = false;
 
         System.out.println("=========DEMO==========");
         System.out.println("Введите имя");
@@ -55,12 +54,14 @@ public class App {
                 if (location == 1) {
                 System.out.println("=========DEMO==========");
                 System.out.println("Что вы хотите купить");
-                System.out.println("После покупки предмета автоматически начнётся бой");
+                System.out.println("После покупки предмета автоматически начнётся бой с магом");
                 System.out.println("1 - Зелье лечения");
                 System.out.println("2 - Увеличение здоровья");
                 System.out.println("3 - Выйти из магазина");
                 System.out.println("Ваш баланс " + player1.getGold() + " золота");
                 System.out.println("Ваше текущее количество зелий = " + player1.getAmount_of_potions());
+
+                enemy = new Mage("Vladimir", 70, 50);
                 lavka = scanner.nextInt();
                 if (lavka == 1) {
                     player1.buyPotion();
